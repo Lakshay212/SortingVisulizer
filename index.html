@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="nav">
+        <ul class="list flex">
+            <li><div class="block flex sort Bubblesort" data-sort="Bubblesort">Bubble Sort</div></li>
+            <li><div class="block flex sort Insertionsort" data-sort="Insertionsort">Insertion Sort</div></li>
+            <li><div class="block flex sort Selectionsort" data-sort="Selectionsort">Selection Sort</div></li>
+            <li><div class="block flex sort Mergesort" data-sort="Mergesort">Merge Sort</div></li>
+            <li><div class="block flex sort Quicksort" data-sort="Quicksort">Quick Sort</div></li>
+            <li><div class="block flex sort Radixsort" data-sort="Radixsort">Radix Sort</div></li>
+        </ul>
+    </div>
+    <div class="inputs flex">
+        <div class="numbers"><p>Number of element</p><input type="range" name="number" class="number" id="number" min="10" max="500" value="100"><p class="Num">100</p></div>
+        <div class="Speed"><p>Speed</p><input type="range" name="speed" class="speed" id="speed" min="0.25" max="100.25" value="1"><p class="Spe">1</p></div>
+    </div>
+    <div class="buttons flex">
+        <input type="button" placeholder="suffle" value="Shuffle" class="Shuffle button">
+        <input type="button" placeholder="sort" value="Sort " class="Sort button">
+    </div>
+    <div class="flex" style="justify-content: center;">
+        <div class="bars flex">
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
